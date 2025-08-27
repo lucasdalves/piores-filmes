@@ -1,0 +1,9 @@
+com\dev\piorfilme\PiorFilmeApplication.class
+com\dev\piorfilme\entities\Movie.class
+com\dev\piorfilme\service\CsvImporter.class
+com\dev\piorfilme\Loader.class
+com\dev\piorfilme\controller\WorstMoviesController.class
+com\dev\piorfilme\service\WorstMoviesService.class
+com\dev\piorfilme\repositories\MoviesRepository.class
+com\dev\piorfilme\entities\MovieOut.class
+com\dev\piorfilme\entities\WorstMovies.class
